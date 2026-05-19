@@ -1,4 +1,4 @@
-# Starship Game for Playdate
+# Spaceship Game for Playdate
 
 ![Lua](https://img.shields.io/badge/lua-000080?style=for-the-badge&logo=lua&logoColor=white)
 
